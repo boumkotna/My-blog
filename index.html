@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page d'acceuil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>
+            <span class="nom">BOUM KOTNA</span> <span class="prenom">Cédric Ivan</span>
+        </h1>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="onglet-accueil">Accueil</a></li>
+                <li><a href="about.html" target="_blank" class="onglet-about">A propos</a></li>
+                <li><a href="projets.html" target="_blank" class="onglet-projets">Projets</a></li>
+                <li><a href="competences.html" target="_blank" class="onglet-competences">Compétences</a></li>
+                <li><a href="contact.html" target="_blank" class="onglet-contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="contenu">
+        <p>Je suis <span class="bleu">Cédric Ivan</span>, Développeur en devenir</p>
+        <p>passionné par le web et le design !</p>
+        <div class="bouton-container"><a href="projets.html" class="bouton">Voir mes projets</a></div>
+    </div>
+    <div class="image">
+        <img src="Assets/Whisk_cafd951065.jpg" alt="Description de l""Description de l'image">
+    </div>
+    
+    <div class="zone-grise">
+    <div>
+    <h2 class="titre-apropos">A propos</h2>
+    </div>
+    <div class="content" class="texte5">
+     <p>Je m'appelle <span class="bleu">BOUM KOTNA</span>, passionné par la</p>
+     <p>création de sites web modernes et interactifs</p>
+     </div>
+
+      
+      <div class="content" class="texte6">
+     <p>Je suis actuellement étudiant en <span class="bleu">développement web</span>,</p>
+     <p>et je cherche à améliorer mes compétences en JavaScript, HTML et CSS.</p>
+     </div>
+     <div class="content" class="texte7">
+     <p>J'adore transformer mes idées en projets concrets</p>
+     <p>et expérimenter avec les nouvelles technologies.</p>
+     <div class="bouton-containeur"><a href="Assets/Mon CV - Portfolio.pdf" class="bouton">Télécharger mon CV</a></div>
+     </div>
+
+     <div class="image-circulaire">
+        <img src="Assets/008.jpg" alt="Image">
+     </div>
+     </div>
+
+     <div>
+        <h2 class="titre-mesprojets">Mes projets</h2>
+     </div>
+
+     <div class="projets">
+    <figure>
+        <img src="Assets/download.jpeg" alt="Image1">
+        <figcaption>Projet 1 : Mini-jeu Mario</figcaption>
+        <div class="bouton-containere"><a href="Assets/download.jpeg" class="bouton">Voir</a></div>
+    </figure>
+    <figure>
+        <img src="Assets/images (7).jpeg" alt="Image2">
+        <figcaption>Projet 2 : Mini-jeu Game Boy</figcaption>
+        <div class="bouton-containere"><a href="Assets/images (7).jpeg" class="bouton">Voir</a></div>
+    </figure>
+    <figure>
+        <img src="Assets/images (5).jpeg" alt="Image3">
+        <figcaption>Projet 3 : Mini-jeu Cartoon</figcaption>
+        <div class="bouton-containere"><a href="Assets/images (5).jpeg" class="bouton">Voir</a></div>
+    </figure>
+   </div>
+
+   <div class="zone-azure">
+   <div class="titre-mescompetences">
+    <h2>Mes compétences</h2>
+   </div>
+   <div class="soft-skills">
+    <h3>Soft skills</h3>
+    <ul>
+        <li>
+            <div class="ligne-competence">
+                <span>Adaptabilité</span>
+                <div class="barre">
+                    <div class="remplissage" style="width: 80%;"></div>
+                </div>
+            </div>
+        </li>
+        <li>
+            <div class="ligne-competence">
+                <span>Résolution des problèmes</span>
+                <div class="barre">
+                    <div class="remplissage" style="width: 75%;"></div>
+                </div>
+            </div>
+        </li>
+        <li>
+            <div class="ligne-competence">
+                <span>Sens de la créativité</span>
+            <div class="barre">
+                <div class="remplissage" style="width: 70%;"></div>
+            </div>
+            </div>
+        </li>
+    </ul>
+   </div>
+
+   <div class="hard-skills">
+    <h3>Hard skills</h3>
+    <ul>
+        <li>
+            <div class="ligne-competence">
+                <span>Maîtrise de HTML</span>
+                <div class="barre">
+                    <div class="remplissage" style="width: 85%;"></div>
+                </div>
+            </div>
+        </li>
+        <li>
+            <div class="ligne-competence">
+                <span>Maîtrise de CSS</span>
+                <div class="barre">
+                    <div class="remplissage" style="width: 70%;"></div>
+                </div>
+            </div>
+        </li>
+        <li>
+            <div class="ligne-competence">
+                <span>Maîtrise des objets JavaScript</span>
+            <div class="barre">
+                <div class="remplissage" style="width: 70%;"></div>
+            </div>
+            </div>
+        </li>
+        <li>
+            <div class="ligne-competence">
+                <span>Prise en main de VS Code</span>
+            <div class="barre">
+                <div class="remplissage" style="width: 80%;"></div>
+            </div>
+            </div>
+        </li>
+    </ul>
+   </div>
+   </div>
+
+   <div class="formulaire-contact">
+    <h2>Vous avez un <span class="bleu">projet en tête ?</span><br>N'hésitez pas à me <span class="bleu">contacter</span></h2>
+    <form action="traitement.php" method="post" target="_blank" onsubmit="return validateForm()">
+        <div class="champs-prenom-nom">
+            <div class="prenom">
+            <label for="prenom">Votre prénom</label>
+            <input type="text" id="prenom" name="prenom" maxlength="20" placeholder="Cédric">
+        </div>
+        <div class="champ-nom">
+            <label for="nom">Votre nom</label>
+            <input type="text" id="nom" name="nom" maxlength="20" placeholder="Boum Kotna">
+         </div>
+         <div class="champ-sujet">
+            
+            <div class="sujet">
+                <label for="sujet">Votre sujet</label>
+                <input type="text" id="sujet" name="sujet" maxlength="50">
+                <div class="champ-message">
+                <label for="message"></label> 
+                <textarea name="message" id="message" cols="50" rows="4"></textarea>
+                <input type="submit" value="Envoyer">
+            
+         </div>
+            </div>
+         </div>
+         
+         
+         
+    </form>
+   </div>
+<footer>
+    <div class="footer-gauche">
+    <p>Designed by <span class="bleu">Cédric Ivan</span> with HTML CSS JS</p>
+    </div>
+    <div class="footer-droite">
+        <p>Tous droits réservés - 2025</p>
+    </div>
+</footer>
+<script src="code.js"></script>
+</body>
+</html>

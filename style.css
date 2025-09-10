@@ -1,0 +1,288 @@
+body {
+    background-color: white; margin: 0; padding: 0;
+}
+
+header {
+    text-align: left; background-color: black; padding-top: 40px; padding-bottom: 40px; padding-left: 10px; padding-right: 10px; display: flex; align-items: center;
+}
+
+header h1 {
+    margin: 0;
+}
+.nom {
+    color: white;
+}
+
+.prenom {
+    color: aqua;
+}
+
+nav {
+    margin-left: 300px;
+}
+
+nav ul {
+    list-style: none; margin: 0; padding: 0;
+}
+
+nav ul li {
+    display: inline-block;
+}
+
+nav ul li:nth-child(n+2) a {
+    color: white;
+}
+
+nav ul li:nth-child(n+2) {
+    margin-left: 50px;
+}
+
+nav ul li:nth-child(3) a {
+    color: white;
+}
+
+nav ul li:nth-child(3) {
+    margin-left: 50px;
+}
+
+.onglet-accueuil {
+    color: aqua; padding: 5px 10px; text-decoration: none; border-radius: 5px; font-size: 8px;
+}
+
+.onglet-accueuil:hover {
+    background-color: aqua;
+}
+
+.onglet-projets {
+    margin-left: auto;
+}
+
+.onglet-projets a {
+    color: white;
+}
+
+.onglet-competences {
+    margin-left: auto;
+}
+
+.onglet-competences {
+    color: white;
+}
+
+.onglet-contact {
+    margin-left: auto;
+}
+
+.onglet-contact {
+    color: white;
+}
+
+
+.contenu {
+    margin-top: 120px; padding: 0 20px; text-align: left;
+}
+
+.contenu p {
+    font-size: 30px; margin-left: 50px;
+}
+
+
+.image {
+    position: absolute; right: 200px; top: 350px; transform: translateY(-50%); display: flex; align-items: center;
+}
+
+.image img {
+    width: 400px; height: auto;
+}
+
+.bleu {
+    color: aqua;
+}
+
+.texte2 p:first-child {
+    margin-top: 30px;
+}
+
+.texte3 p:first-child {
+    margin-top: 30px;
+}
+
+.projets {
+    display: flex; justify-content: space-around;
+}
+
+figure {
+    text-align: center; margin: 60px 120px;
+}
+
+img {
+    width: 200px; height: 150px; object-fit: cover; border-radius: 10px;
+}
+
+figcaption {
+    font-size: 16px; font-style: italic; margin-top: 10px;
+}
+
+.bouton-container {
+     margin-top: 20px; margin-left: 160px;
+}
+
+.bouton {
+    background-color: aqua; color: white; padding: 10px 20px; border: none; border-radius: 5px; text-decoration: none; font-size: 20px; font-weight: bold;
+}
+
+.bouton:hover {
+    background-color: aqua;
+}
+
+
+
+.titre-apropos {
+    text-align: center; color: aqua; margin-top: 180px; font-weight: bold; font-size: 28px;
+}
+
+.content {
+    margin-top: 50px; padding: 0 20px; text-align: left; font-size: 18px;
+}
+
+.texte6 p:first-child {
+    margin-top: 20px;
+}
+
+.texte7 p:first-child {
+    margin-top: 20px;
+}
+
+.image-circulaire {
+   float: right; margin: 5px; margin-right: 300px; top: 350px; transform: translateY(-150%); display: flex; align-items: center;
+}
+
+.image-circulaire img {
+    width: 200px; height: 200px; border-radius: 50%; object-fit: cover;
+}
+
+.bouton-containeur {
+    margin-top: 20px; margin-left: 50px;
+}
+
+.zone-grise {
+    margin-top: 120px; padding: 0 35px; text-align: left; background-color: azure;
+}
+
+.titre-mesprojets {
+    text-align: right; color: aqua; margin-top: 0 120px; font-weight: bold; font-size: 28px;
+}
+
+.bouton-containere {
+     margin-top: 20px; margin-left: 0 200px;
+}
+
+.soft-skills {
+    float: left; width: 45%; padding: 20px; margin: 10px; background-color: white; border: 1px solid; border-radius: 10px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 50px; text-align: left; font-size: 18px;
+}
+
+.hard-skills {
+    float: right; width: 45%; padding: 20px; margin: 10px; background-color: white; border: 1px solid; border-radius: 10px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 0; text-align: left; font-size: 18px; transform: translateY(-114%); display: flex;
+}
+
+.soft-skills li .hard-skills li {
+    list-style: none; margin-bottom: 20px; color: black; margin-top: 50px; text-align: left; font-size: 18px;
+}
+
+.barre {
+    background-color: white; width: 100%; height: 10px; border-radius: 5px;
+}
+
+.remplissage {
+    background-color: aqua; height: 10px; border-radius: 5px;
+}
+
+.titre-mescompetences {
+    text-align: center; color: black; margin-top: 180px; font-weight: bold; font-size: 18px;
+}
+
+.zone-azure {
+    margin-top: 120px; padding: 0 45px; background-color: azure; text-align: left;
+}
+
+.formulaire-contact {
+    background-color: black; color: white; padding: 20px; display: flex; flex-direction: column; align-items: center; width: 100%; 
+}
+
+.formulaire-contact form {
+    display: flex; flex-direction: column; align-items: center;
+}
+
+
+.formulaire-contact h2 {
+    text-align: center; margin-bottom: 20px;
+}
+
+.formulaire-contact form {
+    width: 80%; display: flex; flex-direction: column;
+}
+
+.champs-prenom-nom {
+    display: flex; justify-content: space-between; margin-bottom: 20px; width: 40%; max-width: 500px; gap: 10px;
+}
+
+.champ-prenom, .champ-nom {
+    width: 90%; display: flex; flex-direction: column; 
+}
+
+
+.sujet {
+    width: 95%; display: flex; flex-direction: column;  margin-right: 150px; margin-left: auto; padding: 50px; padding-left: 0; padding-right: 0 400px;  max-width: 500px;
+}
+
+
+
+.champ-message {
+    display: flex; flex-direction: column; width: 100%; justify-content: space-between; 
+}
+
+
+
+.formulaire-contact textarea {
+    padding: 10px; border: none; border-radius: 5px; width: 100%; height: 150px; resize: vertical;
+}
+
+.formulaire-contact label {
+    margin-bottom: 10px; color: white;
+}
+
+.champ-prenom label, .champ-nom label, .sujet label {
+    height: 14px; margin-bottom: 5px;
+}
+
+.formulaire-contact input, .formulaire-contact textarea {
+    padding: 10px; margin-bottom: 20px; border: none; border-radius: 5px;
+}
+
+.formulaire-contact input[type="submit"] {
+    background-color: aqua; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; align-self: center;
+}
+
+.formulaire-contact input[type="submit"]:hover {
+    background-color: aqua;
+}
+
+footer {
+    position: fixed; bottom: 0; left: 0; padding: 10px; background-color: white; color: black; width: 100%; font-size: 14px; display: flex; justify-content: space-between;
+}
+
+.footer-gauche, .footer-droite {
+    margin: 0;
+}
+
+.footer-gauche p, .footer-droite p {
+    margin: 0;
+}
+
+.footer-droite {
+    margin-right: 40px;
+}
+
+
